@@ -41,8 +41,8 @@ fun RotaryKnob(
     valueText: String,
     tint: Color = Color(0xFFA3FF1F),
     knobSize: Dp = 60.dp,
-    onValueChange: (Float) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onValueChange: (Float) -> Unit
 ) {
     val currentValue by rememberUpdatedState(value)
     val currentCallback by rememberUpdatedState(onValueChange)
